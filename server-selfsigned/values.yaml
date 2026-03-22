@@ -1,0 +1,22 @@
+credentials:
+  admin:
+    user: admin
+    password: "YourAdminPassword"
+  db:
+    internal:
+      user: susemanager
+      password: "YourDBPassword"
+    admin:
+      user: postgres
+      password: "YourDBAdminPassword"
+    reportdb:
+      user: pythia
+      password: "YourReportDBPassword"
+
+global:
+  fqdn: "uyuni-test.example.com"
+
+server-helm:
+  repository: localhost/uyuni-local
+  pullPolicy: Never
+  tag: test

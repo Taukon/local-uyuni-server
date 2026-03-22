@@ -1,0 +1,4 @@
+.env
+artifacts
+**/*.tgz
+Chart.lock
