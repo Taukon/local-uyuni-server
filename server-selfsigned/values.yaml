@@ -13,6 +13,16 @@ credentials:
       user: pythia
       password: "YourReportDBPassword"
 
+ssl:
+  country: "DE"
+  province: "Bayern"
+  locality: "Nurnberg"
+  org: "Example"
+  orgUnit: "Test"
+  email: "admin@example.com"
+
+certManagerNamespace: "cert-manager"
+
 global:
   fqdn: "uyuni-test.example.com"
 
